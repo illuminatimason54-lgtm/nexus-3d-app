@@ -1,0 +1,13 @@
+{
+  "appId": "com.meincol.nexus3d",
+  "appName": "NEXUS 3D Architect",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": true,
+    "backgroundColor": "#06080d"
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}
