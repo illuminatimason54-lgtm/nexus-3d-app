@@ -1,0 +1,10 @@
+{
+  "name": "NEXUS 3D - AI Game Architect",
+  "short_name": "NEXUS 3D",
+  "description": "Estudio de arquitectura de videojuegos 3D AAA y generador de prompts para Lovable.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#06080d",
+  "theme_color": "#06080d",
+  "orientation": "any"
+}
